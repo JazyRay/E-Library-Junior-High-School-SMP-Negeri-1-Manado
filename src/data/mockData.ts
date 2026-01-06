@@ -24,7 +24,7 @@ export const books: Book[] = [
     judulBuku: 'Bahasa Indonesia untuk SMP',
     jilid: '1',
     golonganBuku: 'Pelajaran',
-    penulis: 'Prof. Bambang Suryanto',
+    penulis: 'Prof. John Socrates',
     penerbit: 'Gramedia',
     tempatTerbit: 'Jakarta',
     tahunTerbit: '2023',
